@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-county-green: #5b8c3b;
+  --color-county-dark-green: #3e6f2e;
+  --color-county-blue: #2a6f7f;
+  --color-county-bg: #f5f6f7;
+  --color-county-panel: #e9ecef;
+  --color-county-text: #2f3a40;
+  --color-county-text-secondary: #6c757d;
+  --color-county-white: #ffffff;
+  --font-sans: var(--font-inter);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f5f6f7;
+  color: #2f3a40;
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (max-width: 639px) {
+  body.ai-chat-page .ai-chat-footer {
+    display: none;
+  }
+}
