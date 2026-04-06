@@ -1,11 +1,29 @@
-Largemouth Bass  
-Micropterus salmoides  
+# Fish Profiles for a Cedar Park and Austin Metro Nature Education Website
+
+## Purpose and scope
+
+Your project proposal describes an educational website experience designed to help people in the Cedar Park / Central Texas / Austin metropolitan area learn about local aquatic life in a park-and-trail context. This fish guide serves as a comprehensive reference to freshwater species found in local ponds, lakes, and creek systems.
+
+This reference delivers fish species in the exact website-friendly format you provided (Common Name → Scientific Name → Native/Introduced → Description/Habitat/Where Found In The Park/Ecological Role/Fun Fact). The goal is to produce copy that works for casual park visitors (quick ID + "where to look") while still being biologically grounded for education and stewardship.
+
+## About Central Texas freshwater fish
+
+Fish in Central Texas parks range from large predatory species like catfish and bass to small minnows and shiners, creating complex food webs both within the water and linking aquatic and terrestrial ecosystems. The parks' lake and creek habitats host communities shaped by water temperature, dissolved oxygen, flow rate, cover availability, and food supply. Fish populations reflect watershed health: clear water with healthy vegetation and diverse habitat structure supports diverse fish communities, while polluted or simplified habitats support only tolerant species.
+
+Central Texas fish communities face unique challenges: invasive species compete with and prey on native fish; periodic drought and flood cycles stress populations; and water quality degradation from runoff reduces habitat quality. Native species have evolved to handle the region's natural fluctuations in water level and temperature, but rapid environmental change can exceed their capacity. Understanding which fish are native versus invasive helps explain why ecosystems change over time and why habitat management matters.
+
+Fish play crucial and often-underappreciated ecological roles: large fish are top predators regulating minnow populations; minnows eat invertebrates and drive nutrient cycling; invertebrate-eating fish control algae and mosquito larvae; and all fish—alive and dead—transfer energy between aquatic and terrestrial food webs (birds eat fish, fish eat insects and invertebrates). Observing fish behavior during different seasons—spawning aggregations in spring, deep-water refuge during summer heat—connects visible fish activity to ecological patterns. Healthy fish populations indicate a functioning aquatic ecosystem.
+
+## Fish profiles
+
+### Largemouth Bass  
+*Micropterus salmoides*  
 
 Native  
 
-**Description:** Largemouth bass are sturdy, olive-green gamefish known for the large mouth that extends past the eye. Adults typically reach 12–18 inches (some up to 2 feet) and weigh several pounds. They have a broad, robust body with dark blotches forming a horizontal band along each side. Breeding behavior in spring creates visible nest beds in shallow water. Young bass grow rapidly in warm months and often develop spots as juveniles before filling in their pattern as they age.  
+**Description:** Largemouth bass are sturdy, olive-green gamefish known for the large mouth that extends past the eye. Adults typically reach 12–18 inches (some up to 2 feet) and weigh several pounds. They have a broad, robust body with dark blotches forming a horizontal band along each side. Breeding behavior in spring creates visible nest beds in shallow water. Young bass grow rapidly in warm months and often develop spots as juveniles before filling in their pattern as they age. Their streamlined body shape makes them powerful swimmers well-adapted to hunting and pursuing prey through aquatic vegetation and structure.  
 
-**Habitat:** These bass prefer warm, calm waters with plenty of cover. In Central Texas parks, they inhabit ponds, lakes, slow-moving river pools, and backwaters. They favor environments with submerged logs, vegetation, or rock shelters. Water clarity can vary; bass thrive in both clear and slightly turbid water, but they usually stay near structure whether it is vegetation or fallen trees. They do best in areas with moderate depths (6–15 feet in deeper lakes, or shaded pockets in creeks) where they can ambush prey.   
+**Habitat:** These bass prefer warm, calm waters with plenty of cover. In Central Texas parks, they inhabit ponds, lakes, slow-moving river pools, and backwaters. They favor environments with submerged logs, vegetation, or rock shelters where they can ambush prey. Water clarity can vary; bass thrive in both clear and slightly turbid water, but they usually stay near structure whether vegetation or fallen trees. They do best in areas with moderate depths (6–15 feet in deeper lakes, or shaded creek pockets) where they can ambush prey while maintaining strategic cover. Bass have excellent vision and adapt quickly to changing light and prey conditions.   
 
 Where Found In The Park  
 Largemouth bass are most likely found in quiet coves of park lakes, slow creek pools behind dams or rock bars, and deep holes along shaded banks. In spring, males can be seen guarding shallow sandy nests near pond edges or creek shoals. Trail signs might point out fishing piers or boathouses on park lakes where bass are often caught.  
@@ -27,7 +45,7 @@ Native
 
 **Description:** Bluegills are common sunfish with a round, flat body up to 6–10 inches long. They are typically blue or olive on top, with vertical dark bars on the sides and bright orange or yellow bellies. A distinctive black “ear” spot on the gill cover (operculum) and a black dot at the base of the tail help identify them. They develop quickly, and juveniles school together while adults tend to be solitary or in small groups. In summer, males create shallow gravel nests in colonies, often near docks or logs.  
 
-**Habitat:** Bluegills prefer warm, well-oxygenated waters with abundant vegetation. In park ponds and creek pools, you’ll find them around lily pads, grasses, or fallen trees. They thrive over sandy or muddy bottoms where they can forage for insects and zooplankton. These fish tolerate a range of water clarities but usually stay in sunny shallows (1–6 feet deep) where their nest colonies get warmth. Plants and brush provide both food (insect prey) and hiding spots from predators.  
+**Habitat:** Bluegills prefer warm, well-oxygenated waters with abundant vegetation. In park ponds and creek pools, you'll find them around lily pads, grasses, or fallen trees in shallow zones. They thrive over sandy or muddy bottoms where they can forage for insects and zooplankton. These adaptable fish tolerate a wide range of water clarities but usually stay in sunny shallows (1–6 feet deep) where nest colonies get warmth and good visibility for protecting young. Plants and brush provide both abundant food resources (insect prey) and critical hiding spots from predators like bass and wading birds. During breeding season, males become territorial and more visible than usual, creating temporary communities where many breeding pairs establish nests in shallow areas.
 
 Where Found In The Park  
 Look for bluegills in almost any calm pond or slow creek with cover. They often hover beneath overhanging banks or near aquatic plants along shorelines. In parks, bluegills show up around fishing platforms and can be seen scooting over sunlit flats in search of food. During nesting season (late spring to summer), watch for circular nests (shallow pits) in groups near grassy banks.  
@@ -49,7 +67,7 @@ Native
 
 **Description:** Channel catfish are slender, silvery-gray to bluish fish with smooth skin and no scales. They have a deeply forked tail and a white or lightly spotted belly. Look for their four pairs of whisker-like barbels around the mouth (hence “catfish”) and a small adipose fin (a fleshy fin) on the back. Young channel cats grow fast; mature ones can reach 1–2 feet or more. They are active mostly at dawn and dusk (crepuscular) and sometimes at night.  
 
-**Habitat:** Channel catfish inhabit a wide range of waters, from small streams to large reservoirs. They prefer deeper holes (5+ feet) during the day and often move into shallower water at night to feed. They are bottom-feeders, so water clarity is less critical, but they do best in habitats with plenty of food (insects, mollusks, smaller fish, detritus). Substrate type varies – they’re comfortable on sand, gravel, or mud – but they often shelter under fallen trees or riverbank undercuts.  
+**Habitat:** Channel catfish are remarkable adapters that inhabit a wide range of waters, from small streams to large reservoirs. These predominantly nocturnal hunters prefer deeper holes (5+ feet) during hot daylight hours and actively move into shallower water at night to feed and search for prey. As bottom-feeders with highly developed sensory whiskers, water clarity is less critical for these fish than for sight-hunting species. They thrive best in habitats with abundant available food (insects, mollusks, smaller fish, and organic detritus). Substrate type varies considerably; they're equally comfortable on sand, gravel, or mud. They often shelter under fallen trees or deep riverbank undercuts where they remain hidden and energy-conservative during daylight hours.
 
 Where Found In The Park  
 In parks with streams or lakes, channel catfish lurk in deep pools and under overhanging banks. They are less likely to be seen but often caught by fishermen using bait on or near the bottom. In shallower ponds, look near stumps or rocky edges after dark. Signs might mark “no fishing” zones to protect young catfish while they feed at night in shallow areas.  
@@ -69,7 +87,7 @@ Cyprinus carpio
 
 Invasive  
 
-**Description:** Common carp are large, heavy-bodied fish introduced from Europe. They can reach 2 feet or more and have bronze-gold scales that shimmer in the sun. Carp have fleshy lips (often seen foraging in mud) and a pair of small barbels (whisker-like feelers) near the mouth. They are omnivores: if you see one, it’s often with mouth down in the sediment, sucking up plants, insects, and small creatures. They can live a long time (over 20 years) and grow very large in warm, rich waters.  
+**Description:** Common carp are large, heavy-bodied fish introduced from Europe and Asia. They can reach 2+ feet and have bronze-gold scales that shimmer in sunlight. Carp have fleshy lips and barbels near the mouth for sensing food in sediment. They are omnivorous bottom-feeders: if you see one, it's often mouth-down in sediment, consuming plants, insects, and invertebrates. They can live over 20 years and grow very large in warm, nutrient-rich waters, with impressive specimens attracting anglers.
 
 **Habitat:** Carp thrive in ponds, lakes, and slow rivers, especially those with muddy bottoms. They prefer warm, nutrient-rich waters and can tolerate low oxygen. Carp often stir up bottom sediment while feeding, which increases water turbidity (cloudiness). In parks, carp are common where warm lakes or impoundments exist. They avoid fast currents, so look for them in backwaters, pond margins, and behind in-park dams.  
 
@@ -96,7 +114,7 @@ Invasive (Sterile Stocked)
 **Habitat:** These fish favor vegetated ponds, lakes, or calm river areas. They need plenty of aquatic plants, which they eat constantly. Water conditions are less critical except that extreme cold can stress them; Central Texas stocks are usually “triploid” (sterile) to prevent breeding. In parks, they are found where milfoil, hydrilla, or other aquatic plants grow thickly. They avoid strong currents, so look in pond corners or near city reservoirs.  
 
 Where Found In The Park  
-Grass carp may be seen cruising along the edges of weedy ponds or lakes. They usually stay near their food, so places rich in submerged plants will hold them. Visitors might spot them at sunrise or sunset when fish sometimes come up shallow to feed on surface plants.  
+Grass carp may be seen cruising along the edges of weedy ponds or lakes, often moving slowly and deliberately through thick vegetation. They usually stay near their food source, so places rich in submerged plants like milfoil and hydrilla will reliably hold them. Visitors might spot them at sunrise or sunset when fish sometimes come up shallow to feed on surface plants, creating visible ripples as they munch aquatic forage. Watch for their distinctive torpedo-shaped silhouette gliding through weedy shallows (1–4 feet deep), and listen for the occasional splash as they jump when disturbed in shallow water.  
 
 **Ecological Role:** Stocked grass carp are used by wildlife managers to control excessive aquatic weeds. While they help reduce invasive plants, if unchecked they can remove too much vegetation, harming habitat. As fish, they are also food for larger predators. Their role in park education is often to explain intentional stocking and plant management.  
 - Controls aquatic weeds by heavy grazing (often a management tool).  
@@ -115,9 +133,9 @@ Native
 
 **Description:** Blue catfish are among the largest North American catfish, often reaching 2–3 feet or more. They have a blue-gray color with white bellies and can have small black spots on young fish. Blue cats have four pairs of barbels and a dorsal fin without a spine (smooth). Unlike channel catfish, their tail is slightly rounded. They grow quickly in our warm lakes and are prized by anglers for their size.  
 
-**Habitat:** These fish prefer large reservoirs and deep river pools. They often congregate in deep water (20+ feet), especially during hot summer days, surfacing at night or early morning to feed near shore. Blue catfish are hardy; they tolerate a wide range of conditions but prefer clearer water with structure (like rocks or submerged timber). In Central Texas, they thrive in big lakes and dams with stable, cool deep spots.  
+**Habitat:** These fish prefer large reservoirs and deep river pools with stable, cool depths. They often congregate in deep water (20+ feet), especially during hot summer days, but surface at night or early morning to feed near shore in shallower water. Blue catfish are hardy and tolerate a wide range of environmental conditions but prefer clearer water with structure (like rocks or submerged timber). In Central Texas, they thrive in big lakes and dams where they can find stable, cool deep zones for summer refuge and active feeding grounds at night.
 
-Where Found In The Park  
+Where Found In The Park
 In large park lakes or rivers, blue catfish hide in deep holes, ledges, and around submerged structures. Anglers often find them during night fishing or with deep-setlines. In daylight, look for them in the deepest dark areas or trailing schools near underwater dropoffs. They are less common in small ponds.  
 
 **Ecological Role:** As top predators, blue catfish eat a variety of prey—small fish, mollusks, and even birds or mammals at the water’s edge. They help control invasive species (like Asian clams) but can also reduce native mussels and perch. Their large size and sport value mean they connect recreation with conservation; healthy catfish populations indicate good water management.  
@@ -137,9 +155,9 @@ Native
 
 **Description:** Flathead catfish have a broad, flat head (hence the name) and a mottled brown body, which camouflages well against wood and rock. Adults often exceed 30 inches and are yellowish-brown with darker patchy bands. They have a single flap of skin under each side of the jaw, and unlike channel cats, flatheads have a square tail. Young flatheads have very large eyes compared to their head, giving them a characteristic deep-set gaze.  
 
-**Habitat:** These fish prefer large rivers and reservoirs with deep, slow-moving water and lots of cover (log jams, undercut banks, deep holes). They are ambush predators, so they lay in wait near submerged structure, darting out to grab prey. In Texas, flatheads avoid the warmer shallows of summer heat, often staying at depth. Spawning occurs in the warm months in moderately shallow riverbackwaters or lake edges.  
+**Habitat:** These fish prefer large rivers and reservoirs with deep, slow-moving water and abundant cover like log jams, undercut banks, and deep holes. They are ambush predators by nature, so they lay in strategic wait near submerged structure, darting out explosively to grab prey with impressive speed. In Texas, flatheads avoid the warmer shallows during summer heat, preferring to remain at safer depths. They spawn in warm months in moderately shallow river backwaters or lake edges where they can guard nests from predators.
 
-Where Found In The Park  
+Where Found In The Park
 Flatheads are most likely found in large creeks or river sections within parks—especially below dams or in spring-fed streams with consistent flow. They are usually deep or hidden, so anglers typically hook them around snags or in deep creek pools. You might see them near old pilings or rocky outcrops in the water, lying motionless.  
 
 **Ecological Role:** Flathead catfish are top carnivores and feed on other fish (even perch and bass), crayfish, and other animals. They can strongly impact fish communities if abundant (they sometimes decline native sunfish or buffalo fish). However, they are natural parts of Texas rivers and indicate good habitat complexity when present. They also attract predators and scavengers—herons and bears have been known to prey on hooked flatheads.  
@@ -294,7 +312,7 @@ Native
 **Habitat:** This species lives in clear, rocky streams and springs. It hides under flat stones in moderate current. They are often found in riffles and pools with gravel or bedrock bottoms. In parks, look for them in spring-fed creeks or cool canyon streams with good water quality.  
 
 Where Found In The Park  
-Park visitors rarely see madtoms, but they inhabit the same creeks where you might wade or rock-hop. Look for them under rocks in clear runs, especially where water stays cold and flowing. Signage might encourage leaving such creeks undisturbed, as they hide under rocks by day.  
+Park visitors rarely see madtoms, but they inhabit the same clear creeks where you might wade or rock-hop during cooler months. Look for them under flat rocks and debris in clear runs, especially where water stays cold and flowing with good oxygen content. They are most active at dusk and after dark, so an evening creek exploration might reveal one if you carefully lift rocks (and return them gently). Signage might encourage leaving such creeks undisturbed, as they hide under rocks by day. If you find one, the presence of this little catfish signals pristine, healthy stream conditions.  
 
 **Ecological Role:** As bottom-dwelling insectivores, madtoms help control aquatic insect larvae. They are also indicators of pristine conditions: their presence often means a stream is very clean. Because they are secretive and small, they mainly serve as prey for larger fish and wading birds. Their limited range in Texas makes them of conservation concern.  
 - Feeds on insects and crustaceans along stream bottoms, aiding nutrient breakdown.  
